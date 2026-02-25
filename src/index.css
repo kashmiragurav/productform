@@ -1,0 +1,56 @@
+body{
+  background-color:lightgrey;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+form{
+  width: 600px;
+  margin: 80px auto;
+  padding: 35px;
+  background-color:rgb(21, 21, 94)
+
+}
+form h2{
+  text-align: center;
+  color:white;
+  font-size: 35px;
+}
+
+form input,
+form select {
+  width:80%;
+  padding:13px;
+  border-radius:5px;
+  font-size:18px;
+  border:1px soild;
+}
+form input:focus,
+form select:focus {
+  border:1px soild;
+
+}
+form submit{
+  width: 300px;
+  padding: 14px;
+  margin: top 10px;
+  background-color: rgb(220, 20, 160);
+  font-size:25px;
+  cursor:pointer;
+  transition:background 0.3s ease;
+}
+
+form button {
+  display: block;          
+  margin: 30px auto 0;    
+  padding: 15px 40px;      
+  font-size: 20px;         
+  font-weight: bold;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
